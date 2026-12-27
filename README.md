@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Sk. Md. Wali Ullah Bulon
 
-<!--
-**sk-md-wali-ullah-bulon/sk-md-wali-ullah-bulon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Electrical & Electronic Engineering (EEE) | Industrial Automation & Robotics**
 
-Here are some ideas to get you started:
+I am a **BITAC Industrial Robot Operation and Troubleshooting Trainee** based in **Dhaka, Bangladesh**. I focus on building practical engineering solutions through automation, control systems and hands-on troubleshooting.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+- Pronouns: **he/him**
+- Training: **Industrial Robot Operation and Troubleshooting — BITAC**
+- Background: **Electrical & Electronic Engineering (EEE)**
+- Location: **Dhaka, Bangladesh**
+- Interests: industrial automation, robotics and practical problem-solving
+
+## Skills & tools
+
+- **Automation:** PLC programming and control systems
+- **Industrial systems:** sensors and pneumatics
+- **Robotics:** industrial robot operation and troubleshooting
+- **Programming:** Python
+- **Engineering:** electrical and electronic systems, testing and fault diagnosis
+
+## What I'm working towards
+
+Developing strong, job-ready skills in industrial automation and robotics, and documenting practical projects and learning on GitHub.
+
+## Connect with me
+
+- LinkedIn: [Sk. Md. Wali Ullah Bulon](https://www.linkedin.com/in/sk-md-wali-ullah-bulon)
+- GitHub: [@sk-md-wali-ullah-bulon](https://github.com/sk-md-wali-ullah-bulon)
