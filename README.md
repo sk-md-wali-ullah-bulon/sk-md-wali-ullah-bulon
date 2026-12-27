@@ -26,5 +26,5 @@ Developing strong, job-ready skills in industrial automation and robotics, and d
 
 ## Connect with me
 
-- LinkedIn: [Sk. Md. Wali Ullah Bulon](https://www.linkedin.com/in/sk-md-wali-ullah-bulon)
+- LinkedIn: [Sk. Md. Wali Ullah Bulon](https://www.linkedin.com/in/sk-md-wali-ullah-bulon-1570b3230)
 - GitHub: [@sk-md-wali-ullah-bulon](https://github.com/sk-md-wali-ullah-bulon)
